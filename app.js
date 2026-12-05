@@ -261,7 +261,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                 iframe = document.createElement('iframe');
                 iframe.className = 'embed-player';
                 iframe.setAttribute('allowfullscreen', 'true');
-                iframe.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-presentation allow-forms');
+                iframe.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-presentation allow-forms allow-pointer-lock');
                 iframe.setAttribute('allow', 'autoplay; fullscreen; encrypted-media; picture-in-picture');
                 playerSection.appendChild(iframe);
             }
