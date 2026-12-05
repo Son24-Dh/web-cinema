@@ -1,4 +1,4 @@
-const CACHE = 'dauphim-v3.2';
+const CACHE = 'dauphim-v3.3';
 const STATIC_ASSETS = [
     './',
     'index.html',
