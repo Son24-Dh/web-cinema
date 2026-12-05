@@ -668,7 +668,20 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
 
     function renderWebPipButton() {
-        if (window.DauPhimAndroid || !document.pictureInPictureEnabled) {
+        if (window.DauPhimAndroid) {
+            return;
+        }
+
+        const hasStandardPip = Boolean(
+            document.pictureInPictureEnabled &&
+            typeof videoElement.requestPictureInPicture === 'function'
+        );
+        const hasWebkitPip = Boolean(
+            typeof videoElement.webkitSetPresentationMode === 'function' &&
+            (!videoElement.webkitSupportsPresentationMode || videoElement.webkitSupportsPresentationMode('picture-in-picture'))
+        );
+
+        if (!hasStandardPip && !hasWebkitPip) {
             return;
         }
 
@@ -677,8 +690,33 @@ document.addEventListener('DOMContentLoaded', async () => {
         button.className = 'sv-btn pip-btn';
         button.innerText = 'Pop-up';
         button.setAttribute('aria-label', 'Mở video dạng pop-up');
-        button.addEventListener('click', () => {
-            videoElement.requestPictureInPicture();
+        button.addEventListener('click', async () => {
+            if (videoElement.style.display === 'none') {
+                showPartyToast('Nguồn phát hiện tại không hỗ trợ Pop-up, hãy chọn nguồn HLS/Vietsub');
+                return;
+            }
+            if (videoElement.readyState === 0) {
+                showPartyToast('Video đang tải, hãy bấm phát trước khi mở Pop-up');
+                return;
+            }
+            try {
+                if (typeof videoElement.webkitSupportsPresentationMode === 'function' &&
+                    videoElement.webkitSupportsPresentationMode('picture-in-picture')) {
+                    const nextMode = videoElement.webkitPresentationMode === 'picture-in-picture'
+                        ? 'inline'
+                        : 'picture-in-picture';
+                    videoElement.webkitSetPresentationMode(nextMode);
+                    return;
+                }
+                if (document.pictureInPictureElement) {
+                    await document.exitPictureInPicture();
+                } else {
+                    await videoElement.requestPictureInPicture();
+                }
+            } catch (err) {
+                console.warn('PiP error:', err);
+                showPartyToast('Trình duyệt chưa sẵn sàng mở Pop-up, hãy bấm phát video trước');
+            }
         });
         serverListContainer.appendChild(button);
     }
