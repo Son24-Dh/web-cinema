@@ -1032,6 +1032,12 @@ main {
     color: #11131a;
 }
 
+.ep-btn.watched:not(.active) {
+    border-color: rgba(111, 207, 151, 0.35);
+    background: rgba(111, 207, 151, 0.12);
+    color: rgba(255, 255, 255, 0.72);
+}
+
 .pip-btn {
     border-color: rgba(255, 224, 138, 0.7);
     color: var(--gold);

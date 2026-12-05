@@ -78,12 +78,22 @@ document.addEventListener('DOMContentLoaded', async () => {
     const episodeGrid = document.getElementById('episode-grid');
     episodeGrid.innerHTML = '';
 
+    let watchedSet = new Set();
+    try {
+        const rawWatched = localStorage.getItem(`dauphim-watched:${movie.id}`);
+        if (rawWatched) watchedSet = new Set(JSON.parse(rawWatched));
+    } catch (e) {}
+
     if (movie.episodes && movie.episodes.length > 0) {
         movie.episodes.forEach(ep => {
             const a = document.createElement('a');
             a.href = `watch.html?id=${movie.id}&tap=${ep.slug}${serverParam}`;
             a.innerText = ep.name;
             a.className = 'ep-btn';
+            const hasProgress = Boolean(localStorage.getItem(`dauphim-progress:${movie.id}:${ep.slug}`));
+            if (watchedSet.has(ep.slug) || hasProgress) {
+                a.classList.add('watched');
+            }
             a.addEventListener('click', () => {
                 cancelAutoplay();
             });

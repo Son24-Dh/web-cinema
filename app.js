@@ -105,6 +105,31 @@ document.addEventListener('DOMContentLoaded', async () => {
         });
     }
 
+    const WATCHED_KEY = `dauphim-watched:${movieId}`;
+
+    function getWatchedSet() {
+        try {
+            const raw = localStorage.getItem(WATCHED_KEY);
+            return new Set(raw ? JSON.parse(raw) : []);
+        } catch (e) {
+            return new Set();
+        }
+    }
+
+    function markEpisodeWatched(slug) {
+        if (!slug) return;
+        const watched = getWatchedSet();
+        if (!watched.has(slug)) {
+            watched.add(slug);
+            try {
+                localStorage.setItem(WATCHED_KEY, JSON.stringify([...watched]));
+            } catch (e) {}
+        }
+        document.querySelectorAll('#episode-list .ep-btn').forEach(b => {
+            if (b.dataset.slug === slug) b.classList.add('watched');
+        });
+    }
+
     function switchEpisode(targetSlug, shouldPushState = true) {
         if (targetSlug === episodeSlug && hlsInstance) {
             return;
@@ -157,12 +182,14 @@ document.addEventListener('DOMContentLoaded', async () => {
     renderServerButtons();
 
     // Render danh sách tập
+    const initialWatched = getWatchedSet();
     movie.episodes.forEach(ep => {
         const btn = document.createElement('a');
         btn.dataset.slug = ep.slug;
         btn.href = `watch.html?id=${encodeURIComponent(movieId)}&tap=${encodeURIComponent(ep.slug)}${currentServerName ? '&sv=' + encodeURIComponent(currentServerName) : ''}`;
         btn.innerText = ep.name;
         btn.className = 'ep-btn';
+        if (initialWatched.has(ep.slug) || localStorage.getItem(`dauphim-progress:${movieId}:${ep.slug}`)) btn.classList.add('watched');
         if (ep.slug === episodeSlug) btn.classList.add('active');
 
         btn.addEventListener('click', (e) => {
@@ -202,6 +229,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     async function initPlayer(m3u8Url) {
         const loadToken = ++playerLoadToken;
+        markEpisodeWatched(episodeSlug);
 
         if (hlsInstance) {
             hlsInstance.destroy();
