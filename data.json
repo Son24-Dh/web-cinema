@@ -1406,9 +1406,27 @@
       "year": "2023",
       "episodes": [
         {
+          "name": "170",
+          "slug": "170",
+          "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/58c1fa2c-c254-41ba-8362-033453fb263c.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/79c61cc5-0530-4f91-bba9-6cc65b337978.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1910899640070189",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/21ea0450-eb03-4950-ac7c-008d31fb4568.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/b44be026-68e1-4472-8a8f-c6033f467b82.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1465591928489407"
+          }
+        },
+        {
           "name": "169",
           "slug": "169",
           "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/093be1d7-28c7-4ef1-932a-bb71397e09a0.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/644a496d-bfe3-4663-8cba-8b0a0a7f2e53.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1597491112144355",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/5e2e54b8-c74e-4240-8b01-dc2ead4edcee.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/6e272f13-f44e-4ac0-8000-a4e467d8fbbd.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1466883181466561",
             "Hà Nội (Vietsub)": "https://a.kvp1202.com/20261201/X9P23UAN/index.m3u8"
           }
         },
@@ -1416,6 +1434,12 @@
           "name": "168",
           "slug": "168",
           "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/cd0fbf4a-376a-4c77-b35c-3eac7e53d02e.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/e66f707d-d14c-4c15-9175-dee0cb876a34.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/2237536493476487",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/50c12626-9743-4f92-9b45-2e413b26bd9e.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/71652c91-2b1d-4d77-bc6f-35b41cc7a536.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/2397420144434562",
             "Hà Nội (Vietsub)": "https://a.kvp1202.com/20261123/vwFER3Gi/index.m3u8"
           }
         },
@@ -1423,6 +1447,12 @@
           "name": "167",
           "slug": "167",
           "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/96c4aa48-0c64-4c6e-89b4-22cd69214eb3.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/359d0234-c0c3-4504-a37d-a3a66e36ce53.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1892857878264418",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/c945489b-0125-4601-8ae6-f4923bb660ac.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/faed9ebb-9fc0-4800-84db-195b31341243.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1662377848659531",
             "Hà Nội (Vietsub)": "https://a.kvp1202.com/20261116/MrPNtpHm/index.m3u8"
           }
         },
@@ -1430,6 +1460,12 @@
           "name": "166",
           "slug": "166",
           "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/4778f5e5-ce6a-4651-b73b-bd3d2fafd7f2.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/6f566b52-3bed-4cbc-9cf4-a7379e9f11ec.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/3046559732356561",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/720bf12f-7bac-440d-824d-70d6919a8b94.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/a44a3d7c-97e9-4dfc-b473-8ef039cd795a.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1675557404095773",
             "Hà Nội (Vietsub)": "https://a.kvp1202.com/20261109/1Rtdidda/index.m3u8"
           }
         },
@@ -1437,7 +1473,12 @@
           "name": "165",
           "slug": "165",
           "servers": {
-            "YanHH3D (Thuyết Minh sv_LINK10)": "https://www.facebook.com/plugins/video.php?height=238&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F4398912893695225%2F&show_text=true&width=560&t=0",
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/b964d451-7de9-4894-b1b2-ad673ac5fb62.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/891e2100-78a5-4daf-a7bc-803f448598ad.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/964118433439939",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/b31fb3e2-386c-4900-a5c3-98e48de1ce44.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/40db4698-403e-4947-a7a5-38e5da6f88f9.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1797089154870465",
             "Hà Nội (Vietsub)": "https://a.kvp1202.com/20261102/ONLyp4gx/index.m3u8"
           }
         },
@@ -3486,6 +3527,30 @@
       "year": "2020",
       "episodes": [
         {
+          "name": "204",
+          "slug": "204",
+          "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/55b265c7-e230-4b4f-97e5-d2229080bc98.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/d4f5b162-2488-4778-80f1-530c44fde559.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1148427734641367",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/e5b6250c-20c7-4b9b-8373-d5cb1d87f4e5.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/1dca6b22-75a8-4855-b48e-94f39f8dfc3b.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/29205637579108244"
+          }
+        },
+        {
+          "name": "203",
+          "slug": "203",
+          "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/00f14fc4-7da8-40fd-bdd9-8b965a096014.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/28f08378-ed02-406b-b2d3-636d7bde2f27.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/2241426656782345",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/06f590b7-69cf-4502-96a2-132e222a9c76.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/13f20b40-74d0-48b3-822b-8fa3b6ea0edf.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1860981235100328"
+          }
+        },
+        {
           "name": "202",
           "slug": "202",
           "servers": {
@@ -4918,9 +4983,27 @@
       "year": "2022",
       "episodes": [
         {
+          "name": "219",
+          "slug": "219",
+          "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/0763bbae-5595-4669-9e76-372400ed65dc.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/70447426-0c35-4575-8ffa-f5419bcf203d.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1149703087554586",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/a2f8c42b-b9be-46dd-82d4-5a460c1566c7.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/568ad4ec-72e9-448f-8fbd-7e500d04eefc.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1061594640286450"
+          }
+        },
+        {
           "name": "218",
           "slug": "218",
           "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/51254f75-86b1-41b4-b571-e9e7fa07be9b.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/25c0c9f7-483f-4f6c-9f2e-a93ac39ef0f3.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1104946389087654",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/2c2e2963-c955-420c-9d3c-c3748048757d.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/009c09fe-d7a9-4fb0-8cb7-ca97fb7fd469.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1565536265262175",
             "Hà Nội (Vietsub)": "https://a.kvp1202.com/20261108/p2yPPodh/index.m3u8"
           }
         },
@@ -4928,6 +5011,12 @@
           "name": "217",
           "slug": "217",
           "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/6e97ce1b-f82e-4625-bcdc-75382236ba09.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/69f3ba0f-2c98-45e4-92df-a11bb1b19b01.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/2071570303495123",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/fb9146e7-a93b-404d-bbfb-f08b8e1358a2.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/169b980e-9ac2-4727-b210-308ea4767c31.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1434474812145350",
             "Hà Nội (Vietsub)": "https://a.kvp1202.com/20261103/5FsndpgF/index.m3u8"
           }
         },
@@ -8714,9 +8803,39 @@
       "year": "2024",
       "episodes": [
         {
+          "name": "52",
+          "slug": "52",
+          "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/e060094a-3835-4b29-94e1-c57a1be0e112.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/c06de77b-86a5-4855-92ce-544ff3a47637.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1162006770075675",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/ab2f1a2e-fffd-4051-b08d-c50f7f8fc0dd.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/ff4b305f-4636-466b-a133-dd7b9bf93193.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1700124521746254"
+          }
+        },
+        {
+          "name": "51",
+          "slug": "51",
+          "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/50e4e9ad-5738-419e-8208-7424de6d559a.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/7fe2e6b0-1264-4479-bf27-47749d02540f.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1770912070641149",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/f88606fb-4b9a-4005-81d5-81dcb9384b3d.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/178e2c03-3a30-4539-ac44-84c308dc2128.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1031631225955175"
+          }
+        },
+        {
           "name": "50",
           "slug": "50",
           "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/7f0d0619-ac63-4b25-b5d9-85c50977abb0.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/91bf12ca-a240-40e1-a94a-81112dc4efe0.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1159085296665597",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/0963af14-8f5d-4873-868e-be5ead8defca.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/f1de20c3-c766-4d92-857c-71d25b867ef9.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1019226717206640",
             "Hà Nội (Vietsub)": "https://a.kvp1202.com/20261128/VLaEUWXU/index.m3u8"
           }
         },
@@ -8724,6 +8843,12 @@
           "name": "49",
           "slug": "49",
           "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/11e5ffa7-5b23-495b-ada0-064adcde9e10.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/a26c7c12-e08b-4b83-8226-9c3fa9278a24.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1013312288489041",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/a6c6cc4b-de02-48b2-ab37-d627ee0fdbc9.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/e8273d66-0abd-473b-866b-3a7618543560.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/4679653685648408",
             "Hà Nội (Vietsub)": "https://a.kvp1202.com/20261121/bcY75AWd/index.m3u8"
           }
         },
@@ -8731,6 +8856,12 @@
           "name": "48",
           "slug": "48",
           "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/ff92d1e4-0245-42d7-b1d0-a0355ad727ac.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/efee6db9-114b-47e5-bc37-0ea43c0f4210.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1440941821563539",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/d05d191a-3f55-4bca-964f-7eb7efdff99e.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/d05d191a-3f55-4bca-964f-7eb7efdff99e.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1873387330500123",
             "Hà Nội (Vietsub)": "https://a.kvp1202.com/20261114/murqh9J3/index.m3u8"
           }
         },
@@ -8738,6 +8869,12 @@
           "name": "47",
           "slug": "47",
           "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/b663d85b-4260-4b4e-b7e3-6f8b1d3c7215.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/104b945f-1b27-470f-9594-a8cc256a32e3.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/3316595991866898",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/7a5a4ae5-e9f1-4edd-8875-e6c020f9dd58.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/20580438-3653-4fd9-b5ce-9db0bbf15533.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1154511583733379",
             "Hà Nội (Vietsub)": "https://a.kvp1202.com/20261107/gV2FChIQ/index.m3u8"
           }
         },
@@ -8745,7 +8882,12 @@
           "name": "46",
           "slug": "46",
           "servers": {
-            "YanHH3D (Thuyết Minh sv_LINK10)": "https://scontent-sin2-9-xx.streamrpt1.site/o2/v/t2/f2/m366/e323e57a-4e5d-40b3-a949-4250342ea9fb.m3u8",
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/3011b52e-dfad-4fb7-b45f-ff25a2d7434e.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/66f02077-f332-41c1-acf2-a2d87668d51c.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/2424510818350789",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/d77bff49-5431-44a3-a39e-d3acc2186668.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/dd6aad3c-e531-4b3b-bb53-fbfacdbdbc6e.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1687092932936440",
             "Hà Nội (Vietsub)": "https://a.kvp1202.com/20261031/5dPRVmgf/index.m3u8"
           }
         },
@@ -9345,9 +9487,27 @@
       "year": "2024",
       "episodes": [
         {
+          "name": "112",
+          "slug": "112",
+          "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/64d266ee-369e-4f37-8643-724bec6b0853.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/634816d0-db5c-4ed6-8460-9881c43d20c3.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1709666300713614",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/9c0293d4-679c-4ce8-b1ad-e653793d78b8.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/dc2d5fac-5ba0-4074-8def-a79903117b6e.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1745486677195323"
+          }
+        },
+        {
           "name": "111",
           "slug": "111",
           "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/160bae90-cf6f-4c1d-be90-308b4178e954.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/0b97857e-ff08-449f-961c-3c686669c7cd.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/2334159544031184",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/10b5d6f3-4b54-4679-bd66-d236f1ca1a55.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/dae26c88-63ae-4810-a212-a5374b51e135.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1572927474594078",
             "Hà Nội (Vietsub)": "https://a.kvp1202.com/20261129/ejJlqTx8/index.m3u8"
           }
         },
@@ -9355,6 +9515,12 @@
           "name": "110",
           "slug": "110",
           "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/baf4dc36-8b38-41dc-8806-65bc10c81b91.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/727392f6-0cbf-4a75-b5ef-f15994f78078.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1148946317535884",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/f1c4133b-741d-4af1-a84e-b1d14bffded2.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/a768f0e4-d2d7-467c-901a-743a4d61b906.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1730031592244643",
             "Hà Nội (Vietsub)": "https://a.kvp1202.com/20261122/hxZHrS72/index.m3u8"
           }
         },
@@ -9362,6 +9528,12 @@
           "name": "109",
           "slug": "109",
           "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/c2c39c85-3b68-4339-9417-d35fd5e04afc.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/b4e33f5c-08a2-4a4b-b174-c7def9eb8659.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1105153248804676",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/f5920d41-99ec-4c14-8b43-fe4ee607e4dd.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/e5b3b380-7f66-423a-8a2c-50ff26257aa4.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/2373654343452085",
             "Hà Nội (Vietsub)": "https://a.kvp1202.com/20261115/mROktgTb/index.m3u8"
           }
         },
@@ -9369,6 +9541,12 @@
           "name": "108",
           "slug": "108",
           "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/3ca33a16-a489-45c9-a665-b9948fb9f390.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/3af33af9-e9e6-4368-92c2-76d6f9aec8fa.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1848589559490487",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/9fc0303b-332b-427d-9855-7f95f3ac1f67.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/d276fd26-50b5-4a94-8e11-0b359194437c.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/2992768471056921",
             "Hà Nội (Vietsub)": "https://a.kvp1202.com/20261108/5Kf04Y0y/index.m3u8"
           }
         },
@@ -9376,7 +9554,12 @@
           "name": "107",
           "slug": "107",
           "servers": {
-            "YanHH3D (Thuyết Minh sv_LINK10)": "https://scontent-sin2-9-xx.streamrpt1.site/o2/v/t2/f2/m366/f70453c9-d893-49d2-9d6e-4002d3b72887.m3u8",
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/1b85233e-5efc-45d8-8c7f-9afdf9594d29.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/f1db9469-62a7-4302-9ea8-d25f9b2b21ff.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1000609795663916",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/d0f66007-5b77-4409-915a-8ed1e5222216.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/8992ffe6-ea56-4688-a1b7-478cbb4d54a0.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/2061824267871148",
             "Hà Nội (Vietsub)": "https://a.kvp1202.com/20261101/kSAmOb8H/index.m3u8"
           }
         },
@@ -10824,9 +11007,39 @@
       "year": "2023",
       "episodes": [
         {
+          "name": "107",
+          "slug": "107",
+          "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/2d508732-af31-403f-adee-55db1bb0abda.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/2443888a-b8fb-4076-8eb9-2295a067b128.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1867187644599334",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/d63f2471-48bc-4ee0-a77e-3c25bd2c7851.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/288bb35d-f0b8-464c-900f-e68fcf41d285.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1227956309573129"
+          }
+        },
+        {
+          "name": "106",
+          "slug": "106",
+          "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/976c802d-8e47-4710-8681-4e643ebe6042.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/ca82b92a-0c4c-4e0b-8fe1-222954548f0f.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1051592261334630",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/9b61e694-56d7-4e43-88fa-ecb78326f8d9.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/f42a73c6-e862-4100-9e61-ded4e2a1e677.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1688655879432547"
+          }
+        },
+        {
           "name": "105",
           "slug": "105",
           "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/e4ecb73a-2bf4-4a6f-8d9e-60a42efff719.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/595f05f8-af80-4618-9784-573db77228c4.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/964111526567131",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/0c4c6427-f604-4cb0-b677-f0044675ba52.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/fe5e41cd-c26a-41ff-aa2c-da691b5b60b5.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/3847787538721608",
             "Hà Nội (Vietsub)": "https://a.kvp1202.com/20261127/KpuwfDWD/index.m3u8"
           }
         },
@@ -10834,6 +11047,12 @@
           "name": "104",
           "slug": "104",
           "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/998d16fd-7bf5-4d2b-8cc1-c30d76fe58a2.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/e93d76fc-8829-4584-9809-14b6988afff7.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1066561249790037",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/9cdf05f6-9172-4f5a-97e8-cea926e5714b.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/45cd42f8-be58-432c-8dab-0a04597884b0.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1496732672322658",
             "Hà Nội (Vietsub)": "https://a.kvp1202.com/20261127/5lPKVY28/index.m3u8"
           }
         },
@@ -10841,6 +11060,12 @@
           "name": "103",
           "slug": "103",
           "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/27222f83-ddef-4a90-9dd3-18ee1d0a3416.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/33541402-a982-48e2-9e0b-baa196d3c519.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1782077212876057",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/f8a40df5-da17-462a-a47e-13d0eacb53c1.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/1ad2912e-f79f-4876-bba0-aec03c587061.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1408298194711626",
             "Hà Nội (Vietsub)": "https://a.kvp1202.com/20261116/dOkA4Ve4/index.m3u8"
           }
         },
@@ -10848,6 +11073,12 @@
           "name": "102",
           "slug": "102",
           "servers": {
+            "YanHH3D (Thuyết Minh 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/e4cfee1c-c159-4220-a70e-1392d20dc6bf.m3u8",
+            "YanHH3D (Thuyết Minh 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/12c71d77-7438-48b0-81fb-9c3a24a18ab6.m3u8",
+            "YanHH3D (Thuyết Minh HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/29586326497687023",
+            "YanHH3D (Vietsub 1080p)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/a450c126-53c5-47b6-9ae3-0f68740c312a.m3u8",
+            "YanHH3D (Vietsub 4K)": "https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/d65b559b-12b7-4ab1-ad6e-28f712508b2b.m3u8",
+            "YanHH3D (Vietsub HD)": "https://scontent-sin2-10-xx.streamrpt2.site/play-fb-v8/play/1278644051113821",
             "Hà Nội (Vietsub)": "https://a.kvp1202.com/20261106/bgnApXni/index.m3u8"
           }
         },

@@ -247,7 +247,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
         const existingIframe = playerSection.querySelector('iframe.embed-player');
         const isEmbed = m3u8Url && (
-            m3u8Url.includes('streamrpt1.site') ||
+            m3u8Url.includes('streamrpt') ||
             m3u8Url.includes('dailymotion.com') ||
             m3u8Url.includes('abysscdn.com') ||
             m3u8Url.includes('/embed/') ||
